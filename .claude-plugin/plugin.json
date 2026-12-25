@@ -1,0 +1,12 @@
+{
+  "name": "markdown-discipline",
+  "description": "Markdown writing discipline that strips AI tells: no em dashes, no marketing fluff, no emoji bullets, sentence case headings.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/markdown-discipline-skills",
+  "repository": "https://github.com/HermeticOrmus/markdown-discipline-skills",
+  "license": "MIT",
+  "keywords": ["markdown", "writing", "documentation", "skills"]
+}

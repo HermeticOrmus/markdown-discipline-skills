@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` that strips AI-slop from markdown. No em dashes, no marketing fluff, no emoji bullets, no triple-cataloging, no soft closes.**
 
+Install it in one line: see [Install](#install).
+
 ## The problem
 
 AI-generated documentation has tells. The em dash everywhere. The "powerful, comprehensive, world-class" adjective stack. The 🎉 Welcome banners. The "It's not X; it's Y" antithesis. The triple-bullet "fast, simple, reliable" cataloging. Soft closes like "Hope this helps!"
@@ -47,7 +49,40 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Worked before/after examples: [`EXAMPLES
 
 ## Install
 
-### As a project CLAUDE.md
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install markdown-discipline --marketplace HermeticOrmus/markdown-discipline-skills
+```
+
+This adds the repository as a marketplace and installs the `markdown-discipline` plugin, which holds one skill: `markdown-discipline`. To see what it loaded:
+
+```bash
+claude plugin details markdown-discipline
+```
+
+`claude plugin validate` states that the one-step form needs Claude Code 2.1.275 or later. The same install in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/markdown-discipline-skills
+claude plugin install markdown-discipline@markdown-discipline-skills
+```
+
+### One line, with the skills CLI
+
+The [`skills`](https://skills.sh/docs) CLI copies the skill to `~/.claude/skills/markdown-discipline`:
+
+```bash
+npx skills add HermeticOrmus/markdown-discipline-skills -g -a claude-code -y
+```
+
+To list what the repository holds without installing:
+
+```bash
+npx skills add HermeticOrmus/markdown-discipline-skills --list
+```
+
+### By hand, as a project CLAUDE.md
 
 Drop [`CLAUDE.md`](CLAUDE.md) at the root of your repository.
 
@@ -57,9 +92,14 @@ curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/markdown-disci
 
 If your project already has a CLAUDE.md, merge or append.
 
-### As a Claude Code skill
+### By hand, as a Claude Code skill
 
-The same content as an installable skill: [`skills/markdown-discipline/`](skills/markdown-discipline/).
+The same content as a skill: [`skills/markdown-discipline/`](skills/markdown-discipline/). Clone the repository and copy the folder:
+
+```bash
+git clone https://github.com/HermeticOrmus/markdown-discipline-skills.git
+mkdir -p ~/.claude/skills && cp -r markdown-discipline-skills/skills/markdown-discipline ~/.claude/skills/
+```
 
 ### In Cursor
 
