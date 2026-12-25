@@ -1,0 +1,15 @@
+{
+  "name": "markdown-discipline-skills",
+  "description": "One plugin: the markdown-discipline skill for Claude Code.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "markdown-discipline",
+      "source": "./",
+      "description": "Markdown writing discipline that strips AI tells: no em dashes, no marketing fluff, no emoji bullets, sentence case headings."
+    }
+  ]
+}
